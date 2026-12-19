@@ -1,5 +1,6 @@
 # Breast Cancer Classification with Explainable AI
 
+🔗 **Live demo:** [Open the app]([https://xxxx.streamlit.app](https://breast-cancer-ml-project-phv5swxbhmche8dshes7fz.streamlit.app/)
 Predicts whether a breast cell sample is **benign** or **malignant** (Wisconsin Original dataset), with a Streamlit interface and an explanation written by an LLM (Gemini).
 
 ## Run
