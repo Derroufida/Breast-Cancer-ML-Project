@@ -13,9 +13,9 @@ For the LLM explanation, set the `GEMINI_API_KEY` environment variable. Never co
 
 ## Files
 
-- `app.py`: interface and model
-- `explain.py`: feature effects and LLM explanation
-- `Breast_Cancer_Mini_Project.ipynb`: data cleaning, EDA and model comparison
+- [`app.py`](app.py): interface and model
+- [`explain.py`](explain.py): feature effects and LLM explanation
+- [`Breast_Cancer_Mini_Project.ipynb`](Breast_Cancer_Mini_Project.ipynb): data cleaning, EDA and model comparison
 - [`BREAST_CANCER_REPORT.pdf`](BREAST_CANCER_REPORT.pdf): project report
 
 > Educational project, not a medical diagnostic tool.
